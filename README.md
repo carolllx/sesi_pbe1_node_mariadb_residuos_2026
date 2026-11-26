@@ -31,7 +31,7 @@ O projeto utiliza o banco de dados `gestao_residuos`, composto pelas tabelas `us
 
 ## Diagrama de Classes
 
-![Diagrama de Classes](diagrama_classes.drawio(3).png)
+![Diagrama_de_Classes](diagrama_classes.drawio(3).png)
 
 ## Testes da API
 
